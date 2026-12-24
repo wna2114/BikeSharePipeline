@@ -157,6 +157,7 @@ The results also highlight the importance of testing recursive forecasting strat
 - **Development Tools:** PyCharm, Git, GitHub
 
 ## Project Structure
+** for the sake of space, data was not uploaded to this repository but can be found here: https://open.toronto.ca/dataset/bike-share-toronto-ridership-data/
 
 ```text
 BikeSharePipeline/
